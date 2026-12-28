@@ -74,6 +74,7 @@ them without being asked.
 | Feature specs (board, transit, mishwar, muslim, …) | [docs/modules/](docs/modules/) |
 | Architecture, performance, routes, schema | [docs/architecture/system_map.md](docs/architecture/system_map.md), [docs/architecture/performance.md](docs/architecture/performance.md), [docs/reference/](docs/reference/) |
 | Deployment, Cloudflare edge & R2 ops | [docs/getting-started/deployment.md](docs/getting-started/deployment.md), [docs/runbooks/cloudflare-and-r2.md](docs/runbooks/cloudflare-and-r2.md) |
+| When asked to produce a video | Read and follow [video-studio/AGENTS.md](video-studio/AGENTS.md) |
 
 ## Pitfalls (things that have bitten us)
 

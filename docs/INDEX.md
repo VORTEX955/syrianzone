@@ -16,6 +16,7 @@ Start with [`AGENTS.md`](../AGENTS.md) for non-negotiable rules and `bash script
 | Add/update SEO metadata, JSON-LD, or OG cards | [guidelines/seo.md](guidelines/seo.md) |
 | Change or add a section icon | [ICONS.md](../ICONS.md) · [design/section-icons/README.md](design/section-icons/README.md) |
 | Work on bundle size, compression, or list perf | [architecture/performance.md](architecture/performance.md) |
+| Produce a product walkthrough, social video, or data explainer | [Video Studio guide](../video-studio/README.md) |
 | Call or add a `/api/v1` endpoint | [reference/api.md](reference/api.md) · [reference/routes-api-map.md](reference/routes-api-map.md) |
 | See where the API is heading and which step comes next | [architecture/api-platform-plan.md](architecture/api-platform-plan.md) |
 | Inspect database tables or R2 asset storage | [reference/database-schema.md](reference/database-schema.md) · [reference/asset-storage.md](reference/asset-storage.md) |

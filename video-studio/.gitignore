@@ -1,0 +1,10 @@
+/node_modules/
+/.cache/
+/.env.local
+/projects/
+/public/brand/
+/public/hdri/
+/public/sfx/
+/public/screens/themes/
+/out/
+*.log
